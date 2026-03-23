@@ -1,0 +1,16 @@
+{
+	"DRUID-DRUID.aromaPrinciple": "Lore",
+	"DRUID-DRUID.banter.alive.endTurnPing": "Co-op hurry up end turn ping message",
+	"DRUID-DRUID.banter.dead.endTurnPing": "...",
+	"DRUID-DRUID.cardsModifierDescription": "__ cards will now appear in rewards and shops.",
+	"DRUID-DRUID.cardsModifierTitle": "__ Cards",
+	"DRUID-DRUID.description": "Character Selection\nScreen Description",
+	"DRUID-DRUID.eventDeathPrevention": "Co-op survival line",
+	"DRUID-DRUID.goldMonologue": "Line spoken when obtaining a large amount of gold",
+	"DRUID-DRUID.possessiveAdjective": "his/her/its",
+	"DRUID-DRUID.pronounObject": "him/her/it",
+	"DRUID-DRUID.pronounPossessive": "his/hers/its",
+	"DRUID-DRUID.pronounSubject": "he/she/it",
+	"DRUID-DRUID.title": "The Druid",
+	"DRUID-DRUID.titleObject": "The Druid"
+}

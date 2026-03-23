@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "sts2": {
+      "command": "python", 
+      "args": ["-u", "run.py"],
+      "cwd": "F:/Projects/STS2/sts2-modding-mcp",
+      "env": {
+        "STS2_GAME_DIR": "F:/SteamLibrary/steamapps/common/Slay the Spire 2",
+        "STS2_DECOMPILED_DIR": "F:/Projects/STS2/sts2-modding-mcp/decompiled",
+        "GDRE_TOOLS_PATH": "F:/Projects/STS2/sts2-modding-mcp/tools/gdre_tools.exe"
+      }
+    }
+  }
+}
